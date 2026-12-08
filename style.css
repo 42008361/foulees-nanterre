@@ -1,0 +1,217 @@
+/* ==========================================================
+   Les Foulées de Nanterre — feuille de style principale
+   ========================================================== */
+
+:root {
+  --bleu-nuit: #16213e;
+  --corail: #e2725b;
+  --citron: #c6ff3d;
+  --sable: #f7f4ee;
+  --vert: #2d4a3e;
+  --gris: #5b6170;
+  --blanc: #ffffff;
+  --rayon: 14px;
+  --ombre: 0 8px 24px rgba(22, 33, 62, 0.10);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--sable);
+  color: var(--bleu-nuit);
+  line-height: 1.65;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: var(--corail); }
+
+/* ---------- En-tête et navigation ---------- */
+header {
+  background: var(--bleu-nuit);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  color: var(--blanc);
+  font-weight: 900;
+  font-size: 1.2rem;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+.logo span { color: var(--citron); }
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.nav a {
+  color: #d6dbe8;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  transition: background 0.2s, color 0.2s;
+}
+.nav a:hover { background: rgba(255, 255, 255, 0.1); color: var(--blanc); }
+.nav a.actif { background: var(--citron); color: var(--bleu-nuit); font-weight: 700; }
+
+/* ---------- Bandeau de page ---------- */
+.hero {
+  background: var(--bleu-nuit);
+  color: var(--blanc);
+  padding: 70px 20px 60px;
+  text-align: center;
+}
+.hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; }
+.hero p { max-width: 680px; margin: 16px auto 0; color: #c9cfdd; font-size: 1.1rem; }
+.hero .etiquette {
+  display: inline-block;
+  background: var(--corail);
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ---------- Contenu ---------- */
+main { max-width: 1100px; margin: 0 auto; padding: 50px 20px 70px; }
+
+section { margin-bottom: 56px; }
+
+h2 {
+  font-size: 1.7rem;
+  margin-bottom: 18px;
+  padding-left: 14px;
+  border-left: 6px solid var(--corail);
+}
+h3 { font-size: 1.2rem; margin-bottom: 8px; }
+
+p + p { margin-top: 12px; }
+
+.deux-colonnes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.cartes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.carte {
+  background: var(--blanc);
+  border-radius: var(--rayon);
+  padding: 24px;
+  box-shadow: var(--ombre);
+}
+.carte .chiffre { font-size: 2rem; font-weight: 900; color: var(--corail); }
+
+.illustration {
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+  width: 100%;
+}
+figcaption { font-size: 0.85rem; color: var(--gris); margin-top: 8px; text-align: center; }
+
+ul.liste { padding-left: 22px; }
+ul.liste li { margin-bottom: 6px; }
+
+.bouton {
+  display: inline-block;
+  background: var(--corail);
+  color: var(--blanc);
+  text-decoration: none;
+  font-weight: 700;
+  padding: 12px 26px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 20px;
+  transition: transform 0.15s, background 0.2s;
+}
+.bouton:hover { background: #c95d47; transform: translateY(-2px); }
+
+/* ---------- Programme (frise) ---------- */
+.frise { position: relative; padding-left: 34px; }
+.frise::before {
+  content: "";
+  position: absolute;
+  left: 10px; top: 6px; bottom: 6px;
+  width: 4px;
+  background: var(--citron);
+  border-radius: 4px;
+}
+.etape { position: relative; background: var(--blanc); border-radius: var(--rayon); padding: 18px 22px; margin-bottom: 16px; box-shadow: var(--ombre); }
+.etape::before {
+  content: "";
+  position: absolute;
+  left: -31px; top: 22px;
+  width: 16px; height: 16px;
+  background: var(--corail);
+  border: 3px solid var(--sable);
+  border-radius: 50%;
+}
+.heure { font-weight: 900; color: var(--corail); margin-right: 8px; }
+
+/* ---------- Tableau ---------- */
+table { width: 100%; border-collapse: collapse; background: var(--blanc); border-radius: var(--rayon); overflow: hidden; box-shadow: var(--ombre); }
+th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid #ece8df; }
+th { background: var(--bleu-nuit); color: var(--blanc); }
+tr:last-child td { border-bottom: none; }
+
+/* ---------- Formulaire ---------- */
+form { background: var(--blanc); padding: 32px; border-radius: var(--rayon); box-shadow: var(--ombre); }
+fieldset { border: none; margin-bottom: 22px; }
+legend { font-weight: 900; font-size: 1.15rem; margin-bottom: 12px; }
+.champ { display: flex; flex-direction: column; margin-bottom: 14px; }
+.ligne { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+label { font-weight: 600; margin-bottom: 4px; font-size: 0.95rem; }
+input, select, textarea {
+  padding: 11px 12px;
+  border: 2px solid #ddd8cc;
+  border-radius: 10px;
+  font: inherit;
+  background: #fcfbf8;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--corail); }
+.choix { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; font-weight: 400; }
+.choix input { width: auto; }
+
+.encadre { background: #fff4e5; border-left: 6px solid var(--corail); padding: 16px 20px; border-radius: 8px; }
+
+/* ---------- Pied de page ---------- */
+footer { background: var(--bleu-nuit); color: #aab2c5; text-align: center; padding: 28px 20px; font-size: 0.9rem; }
+footer strong { color: var(--blanc); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 760px) {
+  .deux-colonnes, .ligne { grid-template-columns: 1fr; }
+  .nav { justify-content: center; }
+  .nav ul { justify-content: center; }
+  form { padding: 22px; }
+}

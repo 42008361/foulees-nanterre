@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="Plan schématique du parcours de 10 km dans le parc">
+  <rect width="1000" height="700" fill="#f3f6f2"/>
+  <path d="M80 120 Q300 40 560 90 Q860 140 920 330 Q960 560 700 620 Q420 680 230 600 Q60 520 70 330 Z" fill="#cfe3c8" stroke="#9cc5a1" stroke-width="4"/>
+  <ellipse cx="520" cy="360" rx="120" ry="70" fill="#9fc9e6"/>
+  <text x="520" y="366" text-anchor="middle" font-family="Arial" font-size="20" fill="#1d4e6e">Étang</text>
+  <path d="M200 520 C160 380 220 220 380 180 S700 160 780 280 S820 500 640 540 S320 580 200 520" fill="none" stroke="#e2725b" stroke-width="10" stroke-linecap="round" stroke-dasharray="1 0"/>
+  <path d="M300 470 C280 380 340 300 450 290 S640 300 640 400 S520 480 300 470" fill="none" stroke="#3e7cb1" stroke-width="7" stroke-dasharray="16 10"/>
+  <circle cx="200" cy="520" r="20" fill="#16213e"/><text x="200" y="527" text-anchor="middle" font-family="Arial" font-weight="700" font-size="16" fill="#c6ff3d">D/A</text>
+  <g font-family="Arial" font-size="18" font-weight="700" fill="#16213e">
+    <circle cx="380" cy="180" r="14" fill="#fff" stroke="#16213e" stroke-width="3"/><text x="380" y="186" text-anchor="middle" font-size="13">2</text>
+    <circle cx="780" cy="280" r="14" fill="#fff" stroke="#16213e" stroke-width="3"/><text x="780" y="286" text-anchor="middle" font-size="13">4</text>
+    <circle cx="640" cy="540" r="14" fill="#fff" stroke="#16213e" stroke-width="3"/><text x="640" y="546" text-anchor="middle" font-size="15">R</text>
+  </g>
+  <g font-family="Arial" font-size="20" fill="#16213e">
+    <rect x="40" y="610" width="22" height="8" fill="#e2725b"/><text x="72" y="620">Boucle 10 km (2 tours de 5 km)</text>
+    <rect x="40" y="645" width="22" height="8" fill="#3e7cb1"/><text x="72" y="655">Course enfants (1,5 km)</text>
+    <text x="560" y="620">R = ravitaillement · 2, 4 = bornes km</text>
+  </g>
+  <text x="960" y="60" text-anchor="end" font-family="Arial" font-weight="700" font-size="26" fill="#16213e">N ↑</text>
+</svg>

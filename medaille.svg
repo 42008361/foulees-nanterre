@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Médaille de finisher">
+  <rect width="600" height="600" fill="#16213e"/>
+  <path d="M220 40 L300 260 L380 40 L330 40 L300 140 L270 40Z" fill="#e2725b"/>
+  <path d="M190 40 L260 230 L300 260 L220 40Z" fill="#c6ff3d"/><path d="M410 40 L340 230 L300 260 L380 40Z" fill="#c6ff3d"/>
+  <circle cx="300" cy="370" r="150" fill="#f4b860" stroke="#d99a3a" stroke-width="14"/>
+  <circle cx="300" cy="370" r="110" fill="none" stroke="#fff3d6" stroke-width="4" stroke-dasharray="6 8"/>
+  <text x="300" y="350" text-anchor="middle" font-family="Arial" font-weight="900" font-size="34" fill="#16213e">FINISHER</text>
+  <text x="300" y="400" text-anchor="middle" font-family="Arial" font-weight="700" font-size="26" fill="#16213e">Les Foulées</text>
+  <text x="300" y="432" text-anchor="middle" font-family="Arial" font-weight="700" font-size="26" fill="#16213e">de Nanterre</text>
+</svg>

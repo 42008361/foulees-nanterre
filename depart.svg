@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Ligne de départ d'une course à pied au lever du soleil">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16213e"/><stop offset="0.6" stop-color="#e2725b"/><stop offset="1" stop-color="#f4b860"/></linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#sky)"/>
+  <circle cx="900" cy="380" r="110" fill="#ffd27a" opacity="0.9"/>
+  <path d="M0 420 Q200 360 400 400 T800 390 T1200 380 V600 H0Z" fill="#2d4a3e"/>
+  <path d="M0 470 Q300 430 600 460 T1200 450 V600 H0Z" fill="#1f3a2f"/>
+  <polygon points="420,600 780,600 640,440 560,440" fill="#3a3a48"/>
+  <line x1="600" y1="600" x2="600" y2="440" stroke="#fff" stroke-width="4" stroke-dasharray="18 14" opacity="0.6"/>
+  <!-- arche de départ -->
+  <rect x="440" y="250" width="22" height="230" fill="#c6ff3d"/>
+  <rect x="738" y="250" width="22" height="230" fill="#c6ff3d"/>
+  <rect x="430" y="220" width="340" height="60" rx="8" fill="#c6ff3d"/>
+  <text x="600" y="262" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="34" fill="#16213e">DÉPART</text>
+  <rect x="520" y="470" width="160" height="10" fill="#fff"/>
+  <!-- coureurs -->
+  <g fill="#16213e">
+    <circle cx="560" cy="400" r="11"/><path d="M553 412 l-10 34 l-14 22 l8 4 l16 -20 l6 -14 l8 20 l-4 30 l9 1 l7 -34 l-8 -30 l12 10 l16 -4 l-2 -7 l-14 2 z"/>
+    <circle cx="640" cy="405" r="10"/><path d="M634 416 l-8 30 l-16 18 l7 5 l17 -18 l5 -12 l8 18 l-3 28 l8 1 l6 -31 l-7 -28 l11 9 l14 -4 l-2 -6 l-13 2 z"/>
+  </g>
+</svg>

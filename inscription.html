@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription | Les Foulées de Nanterre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="logo" href="index.html">Les Foulées <span>de Nanterre</span></a>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="evenement.html">L'événement</a></li>
+        <li><a href="programme.html">Programme</a></li>
+        <li><a href="infos-pratiques.html">Infos pratiques</a></li>
+        <li><a href="inscription.html" class="actif">Inscription</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <span class="etiquette">Inscriptions ouvertes</span>
+    <h1>Je m'inscris</h1>
+    <p>Remplissez le formulaire ci-dessous pour réserver votre dossard. Les places sont limitées.</p>
+  </section>
+
+  <main>
+    <section>
+      <h2>Tarifs</h2>
+      <table>
+        <tr><th>Épreuve</th><th>Tarif</th><th>Âge minimum</th></tr>
+        <tr><td>10 km « La Classique »</td><td>12 €</td><td>16 ans</td></tr>
+        <tr><td>5 km « La Découverte »</td><td>8 €</td><td>12 ans</td></tr>
+        <tr><td>P'tites Foulées (1,5 km)</td><td>Gratuit</td><td>7 à 12 ans</td></tr>
+      </table>
+      <p style="margin-top:12px">Tarif étudiant : −2 € sur présentation de la carte étudiante au retrait du dossard.</p>
+    </section>
+
+    <section>
+      <h2>Formulaire d'inscription</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Vos informations</legend>
+          <div class="ligne">
+            <div class="champ"><label for="prenom">Prénom *</label><input type="text" id="prenom" name="prenom" required></div>
+            <div class="champ"><label for="nom">Nom *</label><input type="text" id="nom" name="nom" required></div>
+          </div>
+          <div class="ligne">
+            <div class="champ"><label for="email">Adresse e-mail *</label><input type="email" id="email" name="email" required></div>
+            <div class="champ"><label for="naissance">Date de naissance *</label><input type="date" id="naissance" name="naissance" required></div>
+          </div>
+          <div class="champ">
+            <label>Sexe</label>
+            <label class="choix"><input type="radio" name="sexe" value="F"> Femme</label>
+            <label class="choix"><input type="radio" name="sexe" value="H"> Homme</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Votre course</legend>
+          <div class="ligne">
+            <div class="champ">
+              <label for="epreuve">Épreuve *</label>
+              <select id="epreuve" name="epreuve" required>
+                <option value="">— Choisir —</option>
+                <option value="10km">10 km « La Classique »</option>
+                <option value="5km">5 km « La Découverte »</option>
+                <option value="enfants">P'tites Foulées (1,5 km)</option>
+              </select>
+            </div>
+            <div class="champ">
+              <label for="taille">Taille du t-shirt</label>
+              <select id="taille" name="taille">
+                <option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option>
+              </select>
+            </div>
+          </div>
+          <div class="champ"><label for="club">Club ou licence (facultatif)</label><input type="text" id="club" name="club" placeholder="Ex. : AS Nanterre Athlétisme"></div>
+          <div class="champ"><label for="message">Remarque (besoin d'accessibilité, question…)</label><textarea id="message" name="message" rows="4"></textarea></div>
+        </fieldset>
+
+        <label class="choix"><input type="checkbox" name="reglement" required> J'accepte le règlement de la course *</label>
+        <label class="choix"><input type="checkbox" name="newsletter"> Je souhaite recevoir les actualités des Foulées de Nanterre</label>
+
+        <button class="bouton" type="submit">Valider mon inscription</button>
+        <p style="font-size:0.85rem;color:#5b6170;margin-top:12px">* Champs obligatoires. Formulaire de démonstration : aucune donnée n'est envoyée.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Les Foulées de Nanterre</strong> — événement fictif créé dans le cadre du M2 STAPS MOS, Université Paris Nanterre.</p>
+    <p>Projet étudiant réalisé par Raphaël — 2026-2027.</p>
+  </footer>
+</body>
+</html>
